@@ -33,10 +33,10 @@ export function TopBar() {
           >
             <WhatsAppIcon />
           </a>
-          <a href="#" aria-label="LinkedIn">
+          <a href="https://www.linkedin.com/company/kbftec/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
             <LinkedInIcon />
           </a>
-          <a href="#" aria-label="Instagram">
+          <a href="https://www.instagram.com/kbftec/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
             <InstagramIcon />
           </a>
         </div>
@@ -283,7 +283,9 @@ export function Footer() {
                 <WhatsAppIcon />
               </a>
               <a
-                href="#"
+                href="https://www.linkedin.com/company/kbftec/"
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="LinkedIn"
                 style={{
                   width: "34px",
@@ -299,7 +301,9 @@ export function Footer() {
                 <LinkedInIcon />
               </a>
               <a
-                href="#"
+                href="https://www.instagram.com/kbftec/"
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="Instagram"
                 style={{
                   width: "34px",

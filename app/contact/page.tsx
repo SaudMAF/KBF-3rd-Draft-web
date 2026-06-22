@@ -92,10 +92,10 @@ export default function ContactPage() {
               </div>
 
               <div className="social-row">
-                <a href="#" aria-label="LinkedIn">
+                <a href="https://www.linkedin.com/company/kbftec/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                   <LinkedInIcon width="16" height="16" />
                 </a>
-                <a href="#" aria-label="Instagram">
+                <a href="https://www.instagram.com/kbftec/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
                   <InstagramIcon width="16" height="16" />
                 </a>
               </div>

@@ -1717,6 +1717,9 @@ html[dir="rtl"] .timeline-item:nth-child(even) .timeline-year { text-align: righ
   .hero-stats { grid-template-columns: 1fr 1fr; }
   .topbar-info { font-size: 12px; gap: 12px; }
   .topbar-info a span.label { display: none; }
+  /* keep the top social icons off the screen edge on phones */
+  .topbar-social { margin-right: 10px; }
+  html[dir="rtl"] .topbar-social { margin-right: 0; margin-left: 10px; }
 }
 
 /* ============================================================

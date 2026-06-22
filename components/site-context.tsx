@@ -14,7 +14,6 @@ import {
   useCallback,
   useContext,
   useEffect,
-  useRef,
   useState,
 } from "react";
 import { usePathname } from "next/navigation";
@@ -54,15 +53,9 @@ export function usePageTitle(key: string) {
   }, [t, key, lang]);
 }
 
-const AR_DIGITS = ["٠", "١", "٢", "٣", "٤", "٥", "٦", "٧", "٨", "٩"];
-
-function localizeNum(n: number | string, lang: Lang): string {
-  return lang === "ar"
-    ? String(n)
-        .split("")
-        .map((c) => (/\d/.test(c) ? AR_DIGITS[+c] : c))
-        .join("")
-    : String(n);
+/* Numbers are always shown in Western (English) digits, in both languages. */
+function localizeNum(n: number | string): string {
+  return String(n);
 }
 
 export function SiteProvider({ children }: { children: React.ReactNode }) {
@@ -71,9 +64,6 @@ export function SiteProvider({ children }: { children: React.ReactNode }) {
   const [mode, setMode] = useState<Mode>("dark");
   const [mounted, setMounted] = useState(false);
   const pathname = usePathname();
-
-  const langRef = useRef<Lang>(lang);
-  langRef.current = lang;
 
   /* ---- load persisted state once ---- */
   useEffect(() => {
@@ -151,7 +141,7 @@ export function SiteProvider({ children }: { children: React.ReactNode }) {
             const p = Math.min(1, (time - start) / duration);
             const eased = 1 - Math.pow(1 - p, 3);
             const val = Math.round(target * eased);
-            el.textContent = localizeNum(val, langRef.current) + suffix;
+            el.textContent = localizeNum(val) + suffix;
             if (p < 1) requestAnimationFrame(tick);
           };
           requestAnimationFrame(tick);
@@ -171,7 +161,7 @@ export function SiteProvider({ children }: { children: React.ReactNode }) {
       const target = parseInt(el.getAttribute("data-counter") || "", 10);
       if (isNaN(target)) return;
       const suffix = el.getAttribute("data-suffix") || "";
-      el.textContent = localizeNum(target, lang) + suffix;
+      el.textContent = localizeNum(target) + suffix;
     });
   }, [lang, mounted]);
 
