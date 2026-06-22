@@ -82,7 +82,7 @@ export default function HomePage() {
           <div className="hero-stats reveal">
             <div className="stat">
               <div className="num">
-                <span className="tnum" data-counter="28">0</span>
+                <span className="tnum" data-counter="28" data-suffix="+">0</span>
                 <span className="unit">{t("home.stat1.unit")}</span>
               </div>
               <div className="label">{t("home.stat1.label")}</div>

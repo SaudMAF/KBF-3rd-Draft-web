@@ -23,6 +23,8 @@ export const I18N: Record<Lang, Record<string, string>> = {
     "nav.contact": "Contact",
     "nav.lang": "العربية",
     "nav.cta": "Get in touch",
+    "search.placeholder": "Search",
+    "search.empty": "No matches found",
 
     "brand.name": "Kuwait British Factory",
     "brand.sub": "TECHNOLOGIES",
@@ -37,7 +39,7 @@ export const I18N: Record<Lang, Record<string, string>> = {
     "home.hero.cta2": "Talk to our team",
 
     "home.stat1.num": "28",
-    "home.stat1.unit": "+ years",
+    "home.stat1.unit": "years",
     "home.stat1.label": "Serving Kuwait since 1997",
     "home.stat2.num": "5",
     "home.stat2.unit": "global",
@@ -497,6 +499,8 @@ export const I18N: Record<Lang, Record<string, string>> = {
     "nav.contact": "تواصل معنا",
     "nav.lang": "English",
     "nav.cta": "تواصل معنا",
+    "search.placeholder": "بحث",
+    "search.empty": "لا توجد نتائج",
 
     "brand.name": "المصنع الكويتي البريطاني",
     "brand.sub": "تكنولوجيا",
@@ -511,7 +515,7 @@ export const I18N: Record<Lang, Record<string, string>> = {
     "home.hero.cta2": "تحدّث مع فريقنا",
 
     "home.stat1.num": "٢٨",
-    "home.stat1.unit": "+ عاماً",
+    "home.stat1.unit": "عاماً",
     "home.stat1.label": "نخدم الكويت منذ ١٩٩٧",
     "home.stat2.num": "٥",
     "home.stat2.unit": "شركاء",

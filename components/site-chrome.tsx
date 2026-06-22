@@ -9,6 +9,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Fragment, useEffect, useState } from "react";
 import { useSite, useT } from "@/components/site-context";
+import { SiteSearch } from "@/components/site-search";
 import {
   WhatsAppIcon,
   LinkedInIcon,
@@ -151,6 +152,7 @@ export function NavBar() {
           </nav>
 
           <div className="nav-actions">
+            <SiteSearch variant="nav" />
             <button
               className="mode-toggle"
               aria-label={mode === "dark" ? "Switch to light mode" : "Switch to dark mode"}
@@ -190,6 +192,10 @@ export function NavBar() {
           <button className="drawer-close" aria-label="Close menu" onClick={() => setMobileOpen(false)}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="m18 6-12 12M6 6l12 12" /></svg>
           </button>
+        </div>
+
+        <div className="mobile-search-wrap">
+          <SiteSearch variant="drawer" />
         </div>
 
         <nav className="mobile-nav">
